@@ -1,14 +1,6 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="galaxy-banner.svg">
-  <source media="(prefers-color-scheme: light)" srcset="galaxy-banner-light.svg">
-  <img src="galaxy-banner.svg" alt="Owen Lugalia Chole - Data Science and Business Intelligence" width="100%">
-</picture>
-
-<img src="photo.jpg" alt="Owen Lugalia Chole" width="150" height="150">
-
 ### Hi there, I'm Owen Lugalia Chole 👋
 
 **Bridging advanced data science and business strategy by turning raw data into actionable insights and intuitive, real-time dashboards.**
