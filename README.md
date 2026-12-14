@@ -67,11 +67,6 @@
 - **Live demo:** [https://bike-rental-shop-mu.vercel.app](https://bike-rental-shop-mu.vercel.app)
 - **Result:** Delivered a polished, user-centric rental experience that simplifies vehicle selection and improves customer engagement.
 
-### 🎧 KnC Music & Wellness
-- **Problem:** Most people juggle separate apps for music, workout planning and progress tracking, so starting a workout means switching between tools, and a plan or a playlist is easy to abandon halfway.
-- **Solution:** A single-page app with four views: a music player with a visualizer, 5-band equalizer, volume boost up to 200%, 0.5x to 2x speed, editable synced lyrics, a sleep timer and five colour themes; home and gym workout planners with a 10-exercise daily routine (2 warm-ups, 6 main, 2 warm-downs), levels, custom exercises and a shuffle option; a reports page with a calendar summary, streaks and records; and a profile with a BMI calculator. A mini-player in each view keeps the music under control while you train.
-- **Tools:** HTML5 Audio, Web Audio API, Single-Page App, JavaScript, Responsive CSS.
-- **Result:** One app now covers the full session, from picking a playlist to planning the routine to reviewing progress, with no switching between apps. A responsive, themeable interface with its own watch widget and a mini-player on every page keeps music playing and controllable throughout.
 ---
 
 <div align="center">
