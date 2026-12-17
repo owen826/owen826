@@ -67,7 +67,15 @@
 - **Live demo:** [https://bike-rental-shop-mu.vercel.app](https://bike-rental-shop-mu.vercel.app)
 - **Result:** Delivered a polished, user-centric rental experience that simplifies vehicle selection and improves customer engagement.
 
+
+### ✅ HabitFlow Habit Tracker
+- **Problem:** Building a daily habit is hard to sustain when progress is invisible. Notes and spreadsheets show no streaks or trends, many tracker apps demand an account, and past days are easy to quietly edit, which makes the record untrustworthy.
+- **Solution:** A single-file habit tracker with three views. Today shows a Monday to Sunday check-in grid per habit, with only today editable and past days locking as done or missed. History shows a month calendar heatmap with a weekly score column and a streak leaderboard of current and best streaks. Insights charts weekly completion and each habit's success rate, with a built-in fallback when offline. Habits have categories and seven colour themes, and there is a light and dark mode. Data is saved in the browser and can be exported or restored as a JSON backup.
+- **Tools:** HTML5, CSS3, JavaScript, Chart.js, localStorage.
+- **Result:** A private, account-free tracker that works offline, keeps an honest record because past days cannot be changed, and turns daily check-ins into streaks, heatmaps and trend charts that show what is and isn't sticking.
+
 ---
+
 
 <div align="center">
 
